@@ -1,0 +1,13 @@
+{
+  "name": "spotify-gesture-controller",
+  "version": "1.0.0",
+  "description": "Control Spotify Desktop using webcam hand gestures",
+  "scripts": {
+    "py": "run.bat",
+    ".py": "run.bat",
+    "start": "run.bat"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
